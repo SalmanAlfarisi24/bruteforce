@@ -1,6 +1,6 @@
 #!/bin/bash
 # install.sh - DeauthScheduler project generator
-# Usage: bash install.sh
+# Usage: bash install.sh t
 
 echo "Creating project folder structure..."
 mkdir -p deauth-scheduler/public
